@@ -36,14 +36,14 @@ importers:
         specifier: 0.13.11
         version: 0.13.11(arktype@2.1.20)(typescript@5.9.3)(zod@3.25.76)
       '@tanstack/react-query':
-        specifier: 5.107.1
-        version: 5.107.1(@types/react@18.3.32)(react@18.3.1)
+        specifier: 5.108.1
+        version: 5.108.1(@types/react@18.3.32)(react@18.3.1)
       '@trpc/client':
         specifier: 11.25.2
         version: 11.25.2(@trpc/server@11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3)
       '@trpc/react-query':
         specifier: 11.25.2
-        version: 11.25.2(@tanstack/react-query@5.107.1(@types/react@18.3.32)(react@18.3.1))(@trpc/client@11.25.2(@trpc/server@11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3))(@trpc/server@11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(react@18.3.1)(typescript@5.9.3)
+        version: 11.25.2(@tanstack/react-query@5.108.1(@types/react@18.3.32)(react@18.3.1))(@trpc/client@11.25.2(@trpc/server@11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3))(@trpc/server@11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(react@18.3.1)(typescript@5.9.3)
       '@trpc/server':
         specifier: 11.25.2
         version: 11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3)
@@ -1133,11 +1133,11 @@ packages:
       zod:
         optional: true
 
-  '@tanstack/query-core@5.107.1':
-    resolution: {integrity: sha512-PSyAik11oQBEVOiVy5hjZWHmoUqOXqK1WYy4v55mcxozEfKaQgpUMsgnXhWjuESzSht8JfzqMS1m6M/9CpNgvg==}
+  '@tanstack/query-core@5.108.1':
+    resolution: {integrity: sha512-GBX6Xsc9E+9eVLLxuM7orQNbssQjpruOCbocBYwT78MjxOWT5I+CWdvEo0N+UM6+oCZEKxuSud1oFLvE3OEmIg==}
 
-  '@tanstack/react-query@5.107.1':
-    resolution: {integrity: sha512-udCOOLp3ZAheUrIHLCe+ZZge6nr2ZUrGMSWcCuXsjY1Bf2JeeE09oxst97PILiCY6N8xo/7bIo3Hvz13zh06FA==}
+  '@tanstack/react-query@5.108.1':
+    resolution: {integrity: sha512-8/p7fpIdmUiKIukQ5ddAMUUSKC7Z8CcgUOBR2r3WqRvMg9Lzc4CXeoFchjfATKvqi23SyYFvesDdOULrvyunNg==}
     peerDependencies:
       '@types/react': ^18 || ^19
       react: ^18 || ^19
@@ -2732,11 +2732,11 @@ snapshots:
       typescript: 5.9.3
       zod: 3.25.76
 
-  '@tanstack/query-core@5.107.1': {}
+  '@tanstack/query-core@5.108.1': {}
 
-  '@tanstack/react-query@5.107.1(@types/react@18.3.32)(react@18.3.1)':
+  '@tanstack/react-query@5.108.1(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
-      '@tanstack/query-core': 5.107.1
+      '@tanstack/query-core': 5.108.1
       react: 18.3.1
     optionalDependencies:
       '@types/react': 18.3.32
@@ -2746,9 +2746,9 @@ snapshots:
       '@trpc/server': 11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3)
       typescript: 5.9.3
 
-  '@trpc/react-query@11.25.2(@tanstack/react-query@5.107.1(@types/react@18.3.32)(react@18.3.1))(@trpc/client@11.25.2(@trpc/server@11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3))(@trpc/server@11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(react@18.3.1)(typescript@5.9.3)':
+  '@trpc/react-query@11.25.2(@tanstack/react-query@5.108.1(@types/react@18.3.32)(react@18.3.1))(@trpc/client@11.25.2(@trpc/server@11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3))(@trpc/server@11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(react@18.3.1)(typescript@5.9.3)':
     dependencies:
-      '@tanstack/react-query': 5.107.1(@types/react@18.3.32)(react@18.3.1)
+      '@tanstack/react-query': 5.108.1(@types/react@18.3.32)(react@18.3.1)
       '@trpc/client': 11.25.2(@trpc/server@11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3))(typescript@5.9.3)
       '@trpc/server': 11.25.2(next@14.2.35(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3)
       react: 18.3.1
