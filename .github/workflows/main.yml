@@ -22,7 +22,7 @@ jobs:
 
       - uses: pnpm/action-setup@v4.4.0
 
-      - uses: actions/setup-node@v4.4.0
+      - uses: actions/setup-node@v7.1.0
         with:
           node-version-file: package.json
           cache: "pnpm" # You can active this cache when your repo has a lockfile
